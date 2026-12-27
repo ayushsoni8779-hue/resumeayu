@@ -1,0 +1,71 @@
+* {
+    padding: 0px;
+    margin: 0px;
+
+}
+
+.web {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    background-color: pink;
+
+}
+
+.box1 {
+
+    box-shadow: 10px 12px rgb(247, 64, 64);
+    border-radius: 15px;
+    background-color: whitesmoke;
+    border: 2px solid rgb(247, 64, 64);
+    width: 250px;
+    height: 400px;
+
+
+}
+
+.photo {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 10px;
+    width: 220px;
+    height: 150px;
+    border: 3px solid rgb(229, 157, 157);
+}
+
+#name {
+    margin-top: 18px;
+    margin-left: 15px;
+    font-family:'Times New Roman', Times, serif ;
+}
+
+#skill {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-left: 15px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: medium;
+    color: blue;
+}
+
+#quote {
+   font-size: medium;
+    margin-top: 20px;
+    margin-left: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.line {
+    margin-top: 20px;
+    direction: column;
+    margin-left: 15px;
+}
+.btn{
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+    color: white;
+    background-color:rgb(247, 64, 64);
+}

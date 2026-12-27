@@ -1,0 +1,53 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.con1{
+    margin-top: 60px ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.con3{
+    margin-top:30px ;
+    align-self: center;
+    border: 2px solid rgb(176, 128, 222);
+     border-radius: 12px;
+    height: 300px;
+    width: 220px;
+    box-shadow: 10px 12px rgb(176, 128, 222);
+}
+#plan{
+    text-align: center;
+    border: 2px solid blueviolet;
+    border-radius: 11px 11px 0px 0px;
+    color: white;
+    font-size: large;
+    height: 60px;
+    width: 218px;
+    padding: 15px 20px;
+ background-color: blueviolet;
+}
+#price{
+    margin-top: 17px;
+    display: flex;
+    justify-content: center;
+}
+small{
+     display: flex;
+    justify-content: center;
+}
+#mess{
+    margin-top: 18px;
+}
+#btn{
+    margin-left: 22px;
+    height: 25px;
+    width: 180px;
+    border-radius: 5px;
+     color: white;
+      background-color: blueviolet;
+}

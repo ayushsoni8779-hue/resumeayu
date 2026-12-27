@@ -1,0 +1,123 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+   
+}
+.con1{
+    margin-top: 60px ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.con3{
+margin-top:30px ;
+    align-self: center;
+    border: 2px solid rgb(253, 149, 108);
+     border-radius: 12px;
+    height: 450px;
+    width: 320px;
+    box-shadow: 10px 12px rgb(243, 118, 90);
+}
+#sub{
+    margin-top: 25px;
+    text-align: center;
+    font-size: x-large;
+}
+.follow{
+    margin-top: 12px;
+    text-align: center;
+    font-size: small;
+}
+.line1{
+    margin: 35px 25px 25px;
+    border: 2px solid blue;
+    border-radius: 10px;
+    height: 55px;
+    background-color: rgb(57, 57, 249);
+
+}
+.face{
+    padding: 2px;
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    
+}
+#f{
+display: inline;
+position: absolute;
+padding-top: 16px;
+padding-left: 110px ;
+color: white;
+
+}
+.line2{
+    margin: 25px 25px 25px;
+    border: 2px solid rgb(69, 66, 66);
+    border-radius: 10px; 
+    height: 55px;
+    background-color:rgb(69, 66, 66);
+
+}
+.twit{
+    padding: 2px;
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    
+}
+#f2{
+display: inline;
+position: absolute;
+padding-top: 16px;
+padding-left: 110px ;
+color: white;
+
+}
+.line3{
+    margin: 25px 25px 25px;
+    border: 2px solid rgb(244, 108, 108);
+    border-radius: 10px; 
+    height: 55px;
+    background-color:rgb(244, 108, 108);
+
+}
+.insta{
+    padding: 2px;
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    
+}
+#f3{
+display: inline;
+position: absolute;
+padding-top: 16px;
+padding-left: 110px ;
+color: white;
+}
+.line4{
+    margin: 25px 25px 25px;
+    border: 2px solid rgb(66, 56, 203);
+    border-radius: 10px; 
+    height: 55px;
+    background-color: rgb(66, 56, 203);
+
+}
+.lin{
+    padding: 2px;
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    
+}
+#f4{
+display: inline;
+position: absolute;
+padding-top: 16px;
+padding-left: 110px ;
+color: white;
+
+}
